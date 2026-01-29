@@ -1,0 +1,1 @@
+export const baseUrl ="https://studentmanagementbe-g1u2.onrender.com"
